@@ -1,0 +1,8 @@
+{
+  "FIREBASE_API_KEY": "copy from your Firebase Web app settings",
+  "FIREBASE_APP_ID": "copy appId",
+  "FIREBASE_MESSAGING_SENDER_ID": "copy messagingSenderId",
+  "FIREBASE_PROJECT_ID": "copy projectId",
+  "FIREBASE_AUTH_DOMAIN": "your-project.firebaseapp.com",
+  "USE_EMULATORS": "false"
+}

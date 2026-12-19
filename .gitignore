@@ -1,0 +1,10 @@
+functions/.secret.local
+functions/node_modules/
+firebase.web.json
+.dart_tool/
+build/
+functions/lib/
+functions/.env*
+.firebase/
+flutter_export_environment.sh
+.firebase-debug.log

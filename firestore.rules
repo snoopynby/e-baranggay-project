@@ -1,0 +1,58 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Helper: Check if user is logged in
+    function isSignedIn() { return request.auth != null; }
+    
+    // Helper: Check if user is admin/staff (Assuming you use custom claims or a role field)
+    function isStaff() { 
+      return isSignedIn() && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role in ['staff', 'approver', 'admin'];
+    }
+
+    // 1. Users collection
+    match /users/{uid} {
+      allow read: if isSignedIn();
+      allow write: if isSignedIn() && request.auth.uid == uid;
+    }
+
+    // 2. Public Catalogs
+    match /documentServices/{doc} { allow read: if true; allow write: if isStaff(); }
+    match /announcements/{doc} { allow read: if true; allow write: if isStaff(); }
+
+    // 3. Notifications (Fixes your Inbox error)
+    match /notifications/{doc} {
+      // Users can read/update their own, Staff can read all
+      allow read, update: if isSignedIn() && (resource.data.ownerId == request.auth.uid || isStaff());
+      allow create: if isSignedIn();
+    }
+
+    // 4. Concerns (Fixes your Concerns error)
+    match /concerns/{doc} {
+      allow read, update: if isSignedIn() && (resource.data.ownerId == request.auth.uid || isStaff());
+      allow create: if isSignedIn();
+    }
+
+    // 5. Document Requests
+    match /documentRequests/{doc} {
+      allow read, update: if isSignedIn() && (resource.data.ownerId == request.auth.uid || isStaff());
+      allow create: if isSignedIn();
+      
+      // Status History
+      match /statusHistory/{entry} {
+        allow read: if isSignedIn();
+        allow write: if isStaff();
+      }
+    }
+
+    // 6. Verification Applications
+    match /verificationApplications/{doc} {
+      allow read, update: if isSignedIn() && (resource.data.ownerId == request.auth.uid || isStaff());
+      allow create: if isSignedIn();
+    }
+
+    // 7. Appointments & Slots
+    match /appointmentSlots/{doc} { allow read: if isSignedIn(); allow write: if isStaff(); }
+    match /appointments/{doc} { allow read, write: if isSignedIn(); }
+  }
+}

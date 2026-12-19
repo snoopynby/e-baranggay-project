@@ -1,0 +1,1222 @@
+[debug] [2026-12-15T00:52:28.810Z] ----------------------------------------------------------------------
+[debug] [2026-12-15T00:52:28.813Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\ASUS\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js emulators:start --import=./emulator-data --export-on-exit
+[debug] [2026-12-15T00:52:28.813Z] CLI Version:   15.38.1
+[debug] [2026-12-15T00:52:28.814Z] Platform:      win32
+[debug] [2026-12-15T00:52:28.814Z] Node Version:  v24.13.1
+[debug] [2026-12-15T00:52:28.814Z] Detected Agent: unknown
+[debug] [2026-12-15T00:52:28.814Z] Time:          Tue Dec 15 2026 08:52:28 GMT+0800 (Philippine Standard Time)
+[debug] [2026-12-15T00:52:28.814Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-15T00:52:32.126Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-15T00:52:32.127Z] > authorizing via signed-in user (n.magtuba.551499@umindanao.edu.ph)
+[debug] [2026-12-15T00:52:32.309Z] Resolved Java binary from java.home: C:\Program Files\Microsoft\jdk-25.0.5.103-hotspot\bin\java.exe
+[debug] [2026-12-15T00:52:32.310Z] Parsed Java major version: 25
+[info] i  emulators: Starting emulators: auth, functions, firestore, hosting, extensions {"metadata":{"emulator":{"name":"hub"},"message":"Starting emulators: auth, functions, firestore, hosting, extensions"}}
+[debug] [2026-12-15T00:52:32.313Z] Checked if tokens are valid: false, expires at: 1797271894739
+[debug] [2026-12-15T00:52:32.314Z] Checked if tokens are valid: false, expires at: 1797271894739
+[debug] [2026-12-15T00:52:32.314Z] > refreshing access token with scopes: []
+[debug] [2026-12-15T00:52:32.318Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-15T00:52:32.318Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-15T00:52:32.764Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2026-12-15T00:52:32.765Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-15T00:52:32.778Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/e-barangay-b8b52 [none]
+[debug] [2026-12-15T00:52:34.497Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/e-barangay-b8b52 200
+[debug] [2026-12-15T00:52:34.497Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/e-barangay-b8b52 {"projectNumber":"687906552760","projectId":"e-barangay-b8b52","lifecycleState":"ACTIVE","name":"e-barangay","labels":{"firebase":"enabled","firebase-core":"disabled"},"createTime":"2026-12-02T18:25:15.757Z","parent":{"type":"organization","id":"871005404768"}}
+[debug] [2026-12-15T00:52:34.522Z] [logging] Logging Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-12-15T00:52:34.522Z] [auth] Authentication Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-12-15T00:52:34.522Z] [firestore] Firestore Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-12-15T00:52:34.522Z] [firestore.websocket] websocket server for firestore only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-12-15T00:52:34.522Z] [hosting] Hosting Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-12-15T00:52:34.523Z] assigned listening specs for emulators {"user":{"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"ui":[{"address":"127.0.0.1","family":"IPv4","port":4000},{"address":"::1","family":"IPv6","port":4000}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}],"auth":[{"address":"127.0.0.1","family":"IPv4","port":9099}],"firestore":[{"address":"127.0.0.1","family":"IPv4","port":8080}],"firestore.websocket":[{"address":"127.0.0.1","family":"IPv4","port":9150}],"hosting":[{"address":"127.0.0.1","family":"IPv4","port":5000}]},"metadata":{"message":"assigned listening specs for emulators"}}
+[debug] [2026-12-15T00:52:34.532Z] Write emulator hub locator at C:\Users\ASUS\AppData\Local\Temp\hub-e-barangay-b8b52.json
+[debug] [2026-12-15T00:52:34.548Z] [Extensions] Started Extensions emulator, this is a noop.
+[debug] [2026-12-15T00:52:34.563Z] [functions] Functions Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-12-15T00:52:34.563Z] [eventarc] Eventarc Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-12-15T00:52:34.563Z] [tasks] Cloud Tasks Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-12-15T00:52:34.563Z] late-assigned ports for functions and eventarc emulators {"user":{"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"ui":[{"address":"127.0.0.1","family":"IPv4","port":4000},{"address":"::1","family":"IPv6","port":4000}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}],"auth":[{"address":"127.0.0.1","family":"IPv4","port":9099}],"firestore":[{"address":"127.0.0.1","family":"IPv4","port":8080}],"firestore.websocket":[{"address":"127.0.0.1","family":"IPv4","port":9150}],"hosting":[{"address":"127.0.0.1","family":"IPv4","port":5000}],"functions":[{"address":"127.0.0.1","family":"IPv4","port":5001}],"eventarc":[{"address":"127.0.0.1","family":"IPv4","port":9299}],"tasks":[{"address":"127.0.0.1","family":"IPv4","port":9499}]},"metadata":{"message":"late-assigned ports for functions and eventarc emulators"}}
+[warn] !  functions: The following emulators are not running, calls to these services from the Functions emulator will affect production: apphosting, database, pubsub, storage, dataconnect {"metadata":{"emulator":{"name":"functions"},"message":"The following emulators are not running, calls to these services from the Functions emulator will affect production: \u001b[1mapphosting, database, pubsub, storage, dataconnect\u001b[22m"}}
+[debug] [2026-12-15T00:52:34.600Z] defaultcredentials: writing to file C:\Users\ASUS\AppData\Roaming\firebase\n_magtuba.551499_umindanao.edu.ph_application_default_credentials.json
+[debug] [2026-12-15T00:52:34.603Z] Setting GAC to C:\Users\ASUS\AppData\Roaming\firebase\n_magtuba.551499_umindanao.edu.ph_application_default_credentials.json {"metadata":{"emulator":{"name":"functions"},"message":"Setting GAC to C:\\Users\\ASUS\\AppData\\Roaming\\firebase\\n_magtuba.551499_umindanao.edu.ph_application_default_credentials.json"}}
+[debug] [2026-12-15T00:52:34.604Z] Checked if tokens are valid: true, expires at: 1797299551765
+[debug] [2026-12-15T00:52:34.605Z] Checked if tokens are valid: true, expires at: 1797299551765
+[debug] [2026-12-15T00:52:34.605Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/e-barangay-b8b52/adminSdkConfig [none]
+[debug] [2026-12-15T00:52:35.189Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/e-barangay-b8b52/adminSdkConfig 200
+[debug] [2026-12-15T00:52:35.189Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/e-barangay-b8b52/adminSdkConfig {"projectId":"e-barangay-b8b52","storageBucket":"e-barangay-b8b52.firebasestorage.app"}
+[info] i  firestore: Importing data from C:\Users\ASUS\Downloads\e-barangay-simple\emulator-data\firestore_export\firestore_export.overall_export_metadata {"metadata":{"emulator":{"name":"firestore"},"message":"Importing data from C:\\Users\\ASUS\\Downloads\\e-barangay-simple\\emulator-data\\firestore_export\\firestore_export.overall_export_metadata"}}
+[debug] [2026-12-15T00:52:35.221Z] Ignoring unsupported arg: auto_download {"metadata":{"emulator":{"name":"firestore"},"message":"Ignoring unsupported arg: auto_download"}}
+[debug] [2026-12-15T00:52:35.221Z] Ignoring unsupported arg: single_project_mode_error {"metadata":{"emulator":{"name":"firestore"},"message":"Ignoring unsupported arg: single_project_mode_error"}}
+[debug] [2026-12-15T00:52:35.221Z] Starting Firestore Emulator with command {"binary":"C:\\Program Files\\Microsoft\\jdk-25.0.5.103-hotspot\\bin\\java.exe","args":["-XX:+IgnoreUnrecognizedVMOptions","-XX:UseAVX=2","-Dgoogle.cloud_firestore.debug_log_level=FINE","-Duser.language=en","-jar","C:\\Users\\ASUS\\.cache\\firebase\\emulators\\cloud-firestore-emulator-v1.22.0.jar","--host","127.0.0.1","--port",8080,"--websocket_port",9150,"--database-edition","standard","--project_id","e-barangay-b8b52","--seed_from_export","C:\\Users\\ASUS\\Downloads\\e-barangay-simple\\emulator-data\\firestore_export\\firestore_export.overall_export_metadata","--rules","C:\\Users\\ASUS\\Downloads\\e-barangay-simple\\firestore.rules","--single_project_mode",true,"--functions_emulator","127.0.0.1:5001"],"optionalArgs":["port","webchannel_port","host","rules","websocket_port","database-edition","functions_emulator","seed_from_export","project_id","single_project_mode"],"joinArgs":false,"shell":false,"port":8080} {"metadata":{"emulator":{"name":"firestore"},"message":"Starting Firestore Emulator with command {\"binary\":\"C:\\\\Program Files\\\\Microsoft\\\\jdk-25.0.5.103-hotspot\\\\bin\\\\java.exe\",\"args\":[\"-XX:+IgnoreUnrecognizedVMOptions\",\"-XX:UseAVX=2\",\"-Dgoogle.cloud_firestore.debug_log_level=FINE\",\"-Duser.language=en\",\"-jar\",\"C:\\\\Users\\\\ASUS\\\\.cache\\\\firebase\\\\emulators\\\\cloud-firestore-emulator-v1.22.0.jar\",\"--host\",\"127.0.0.1\",\"--port\",8080,\"--websocket_port\",9150,\"--database-edition\",\"standard\",\"--project_id\",\"e-barangay-b8b52\",\"--seed_from_export\",\"C:\\\\Users\\\\ASUS\\\\Downloads\\\\e-barangay-simple\\\\emulator-data\\\\firestore_export\\\\firestore_export.overall_export_metadata\",\"--rules\",\"C:\\\\Users\\\\ASUS\\\\Downloads\\\\e-barangay-simple\\\\firestore.rules\",\"--single_project_mode\",true,\"--functions_emulator\",\"127.0.0.1:5001\"],\"optionalArgs\":[\"port\",\"webchannel_port\",\"host\",\"rules\",\"websocket_port\",\"database-edition\",\"functions_emulator\",\"seed_from_export\",\"project_id\",\"single_project_mode\"],\"joinArgs\":false,\"shell\":false,\"port\":8080}"}}
+[info] i  firestore: Firestore Emulator logging to firestore-debug.log {"metadata":{"emulator":{"name":"firestore"},"message":"Firestore Emulator logging to \u001b[1mfirestore-debug.log\u001b[22m"}}
+[debug] [2026-12-15T00:52:35.987Z] WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::allocateMemory has been called by io.netty.util.internal.PlatformDependent0$2 (file:/C:/Users/ASUS/.cache/firebase/emulators/cloud-firestore-emulator-v1.22.0.jar)
+WARNING: Please consider reporting this to the maintainers of class io.netty.util.internal.PlatformDependent0$2
+WARNING: sun.misc.Unsafe::allocateMemory will be removed in a future release
+ {"metadata":{"emulator":{"name":"firestore"},"message":"WARNING: A terminally deprecated method in sun.misc.Unsafe has been called\nWARNING: sun.misc.Unsafe::allocateMemory has been called by io.netty.util.internal.PlatformDependent0$2 (file:/C:/Users/ASUS/.cache/firebase/emulators/cloud-firestore-emulator-v1.22.0.jar)\nWARNING: Please consider reporting this to the maintainers of class io.netty.util.internal.PlatformDependent0$2\nWARNING: sun.misc.Unsafe::allocateMemory will be removed in a future release\r\n"}}
+[debug] [2026-12-15T00:52:37.770Z] Dec 15, 2026 8:52:37 AM com.google.cloud.datastore.emulator.firestore.websocket.WebSocketServer start
+INFO: Started WebSocket server on ws://127.0.0.1:9150
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:52:37 AM com.google.cloud.datastore.emulator.firestore.websocket.WebSocketServer start\r\nINFO: Started WebSocket server on ws://127.0.0.1:9150\r\n"}}
+[debug] [2026-12-15T00:52:37.899Z] 
+API endpoint: http://127.0.0.1:8080
+ {"metadata":{"emulator":{"name":"firestore"},"message":"\nAPI endpoint: http://127.0.0.1:8080\n"}}
+[debug] [2026-12-15T00:52:37.900Z] Database Edition: STANDARD
+Database Mode: CLOUD_FIRESTORE
+
+If you are using a library that supports the FIRESTORE_EMULATOR_HOST environment variable, run:
+
+   export FIRESTORE_EMULATOR_HOST=127.0.0.1:8080
+
+If you are running a Firestore in Datastore Mode project, run:
+
+   export DATASTORE_EMULATOR_HOST=127.0.0.1:8080
+
+Note: Support for Datastore Mode is in preview. If you encounter any bugs please file at https://github.com/firebase/firebase-tools/issues.
+Dev App Server is now running.
+
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Database Edition: STANDARD\nDatabase Mode: CLOUD_FIRESTORE\n\nIf you are using a library that supports the FIRESTORE_EMULATOR_HOST environment variable, run:\r\n\n   export FIRESTORE_EMULATOR_HOST=127.0.0.1:8080\n\nIf you are running a Firestore in Datastore Mode project, run:\r\n\n   export DATASTORE_EMULATOR_HOST=127.0.0.1:8080\n\nNote: Support for Datastore Mode is in preview. If you encounter any bugs please file at https://github.com/firebase/firebase-tools/issues.\r\nDev App Server is now running.\n\r\n"}}
+[info] +  firestore: Firestore Emulator was started in standard edition. {"metadata":{"emulator":{"name":"firestore"},"message":"Firestore Emulator was started in standard edition."}}
+[info] +  firestore: Firestore Emulator UI websocket is running on 9150. {"metadata":{"emulator":{"name":"firestore"},"message":"Firestore Emulator UI websocket is running on 9150."}}
+[info] i  auth: Importing config from C:\Users\ASUS\Downloads\e-barangay-simple\emulator-data\auth_export\config.json {"metadata":{"emulator":{"name":"auth"},"message":"Importing config from C:\\Users\\ASUS\\Downloads\\e-barangay-simple\\emulator-data\\auth_export\\config.json"}}
+[info] i  auth: Importing accounts from C:\Users\ASUS\Downloads\e-barangay-simple\emulator-data\auth_export\accounts.json {"metadata":{"emulator":{"name":"auth"},"message":"Importing accounts from C:\\Users\\ASUS\\Downloads\\e-barangay-simple\\emulator-data\\auth_export\\accounts.json"}}
+[debug] [2026-12-15T00:52:39.048Z] Checked if tokens are valid: true, expires at: 1797299551765
+[debug] [2026-12-15T00:52:39.048Z] Checked if tokens are valid: true, expires at: 1797299551765
+[debug] [2026-12-15T00:52:39.049Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/e-barangay-b8b52/sites 
+[debug] [2026-12-15T00:52:42.089Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/e-barangay-b8b52/sites 200
+[debug] [2026-12-15T00:52:42.089Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/e-barangay-b8b52/sites {"sites":[{"name":"projects/e-barangay-b8b52/sites/e-barangay-b8b52","defaultUrl":"https://e-barangay-b8b52.web.app","appId":"1:687906552760:web:f7063b0e137c614e76ed4d","type":"DEFAULT_SITE"}]}
+[debug] [2026-12-15T00:52:42.089Z] Checked if tokens are valid: true, expires at: 1797299551765
+[debug] [2026-12-15T00:52:42.089Z] Checked if tokens are valid: true, expires at: 1797299551765
+[debug] [2026-12-15T00:52:42.089Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/e-barangay-b8b52/webApps/1:687906552760:web:f7063b0e137c614e76ed4d/config [none]
+[debug] [2026-12-15T00:52:43.128Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/e-barangay-b8b52/webApps/1:687906552760:web:f7063b0e137c614e76ed4d/config 200
+[debug] [2026-12-15T00:52:43.128Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/e-barangay-b8b52/webApps/1:687906552760:web:f7063b0e137c614e76ed4d/config {"projectId":"e-barangay-b8b52","appId":"1:687906552760:web:f7063b0e137c614e76ed4d","storageBucket":"e-barangay-b8b52.firebasestorage.app","apiKey":"AIzaSyBshbZ8miGA9ET80paTIopKnR1kChwGd2k","authDomain":"e-barangay-b8b52.firebaseapp.com","messagingSenderId":"687906552760","measurementId":"G-REMRVF061M","projectNumber":"687906552760","version":"2"}
+[debug] [2026-12-15T00:52:43.136Z] Checked if tokens are valid: true, expires at: 1797299551765
+[debug] [2026-12-15T00:52:43.136Z] Checked if tokens are valid: true, expires at: 1797299551765
+[debug] [2026-12-15T00:52:43.136Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/e-barangay-b8b52 [none]
+[debug] [2026-12-15T00:52:43.505Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/e-barangay-b8b52 200
+[debug] [2026-12-15T00:52:43.506Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/e-barangay-b8b52 {"projectId":"e-barangay-b8b52","projectNumber":"687906552760","displayName":"e-barangay","name":"projects/e-barangay-b8b52","resources":{"hostingSite":"e-barangay-b8b52"},"state":"ACTIVE","labels":{"firebase":"enabled"},"etag":"1_38f44584-204a-405d-8cf7-ceee410ef6af"}
+[debug] [2026-12-15T00:52:43.507Z] Specified "public" directory "build/web" does not exist; Deploy to Hosting site "e-barangay-b8b52" may fail or be empty.
+[info] i  hosting[e-barangay-b8b52]: Serving hosting files from: build/web {"metadata":{"emulator":{"name":"hosting"},"message":"Serving hosting files from: \u001b[1mbuild/web\u001b[22m"}}
+[info] +  hosting[e-barangay-b8b52]: Local server: http://127.0.0.1:5000 {"metadata":{"emulator":{"name":"hosting"},"message":"Local server: \u001b[4m\u001b[1mhttp://127.0.0.1:5000\u001b[22m\u001b[24m"}}
+[debug] [2026-12-15T00:52:43.545Z] [Extensions] Connecting Extensions emulator, this is a noop.
+[info] i  functions: Watching "C:\Users\ASUS\Downloads\e-barangay-simple\functions" for Cloud Functions... {"metadata":{"emulator":{"name":"functions"},"message":"Watching \"C:\\Users\\ASUS\\Downloads\\e-barangay-simple\\functions\" for Cloud Functions..."}}
+[debug] [2026-12-15T00:52:43.549Z] Validating nodejs source
+[warn] !  functions: package.json indicates an outdated version of firebase-functions. Please upgrade using npm install --save firebase-functions@latest in your functions directory. 
+[warn] !  functions: Please note that there will be breaking changes when you upgrade. 
+[debug] [2026-12-15T00:52:48.513Z] > [functions] package.json contents: {
+  "private": true,
+  "main": "lib/index.js",
+  "engines": {
+    "node": "22"
+  },
+  "dependencies": {
+    "cloudinary": "^2.11.0",
+    "firebase-admin": "^13.0.0",
+    "firebase-functions": "^6.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test test/workflow.test.cjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "typescript": "^5.9.3"
+  }
+}
+[debug] [2026-12-15T00:52:48.514Z] Building nodejs source
+[debug] [2026-12-15T00:52:48.515Z] Failed to find version of module node: reached end of search path C:\Users\ASUS\Downloads\e-barangay-simple\functions\node_modules
+[warn] !  functions: Your requested "node" version "22" doesn't match your global version "24". Using node@24 from host. 
+[debug] [2026-12-15T00:52:48.521Z] Could not find functions.yaml. Must use http discovery
+[debug] [2026-12-15T00:52:48.538Z] Found firebase-functions binary at 'C:\Users\ASUS\Downloads\e-barangay-simple\functions\node_modules\.bin\firebase-functions'
+[info] Serving at port 8528
+
+[debug] [2026-12-15T00:52:51.462Z] Got response from /__/functions.yaml {"endpoints":{"portal":{"availableMemoryMb":null,"timeoutSeconds":null,"minInstances":null,"maxInstances":null,"ingressSettings":null,"concurrency":null,"serviceAccountEmail":null,"vpc":null,"platform":"gcfv2","secretEnvironmentVariables":[{"key":"CLOUDINARY_URL"}],"labels":{},"callableTrigger":{},"entryPoint":"portal"},"expireUploads":{"availableMemoryMb":null,"timeoutSeconds":null,"minInstances":null,"maxInstances":null,"ingressSettings":null,"concurrency":null,"serviceAccountEmail":null,"vpc":null,"platform":"gcfv2","secretEnvironmentVariables":[{"key":"CLOUDINARY_URL"}],"labels":{},"scheduleTrigger":{"schedule":"every 24 hours","retryConfig":{}},"entryPoint":"expireUploads"}},"specVersion":"v1alpha1","requiredAPIs":[{"api":"cloudscheduler.googleapis.com","reason":"Needed for scheduled functions."}],"extensions":{},"params":[{"type":"secret","name":"CLOUDINARY_URL"}]}
+[debug] [2026-12-15T00:52:54.518Z] defaultcredentials: writing to file C:\Users\ASUS\AppData\Roaming\firebase\n_magtuba.551499_umindanao.edu.ph_application_default_credentials.json
+[debug] [2026-12-15T00:52:54.520Z] Setting GAC to C:\Users\ASUS\AppData\Roaming\firebase\n_magtuba.551499_umindanao.edu.ph_application_default_credentials.json {"metadata":{"emulator":{"name":"functions"},"message":"Setting GAC to C:\\Users\\ASUS\\AppData\\Roaming\\firebase\\n_magtuba.551499_umindanao.edu.ph_application_default_credentials.json"}}
+[info] +  functions: Loaded functions definitions from source: portal, expireUploads. {"metadata":{"emulator":{"name":"functions"},"message":"Loaded functions definitions from source: portal, expireUploads."}}
+[info] +  functions[us-central1-portal]: http function initialized (http://127.0.0.1:5001/e-barangay-b8b52/us-central1/portal). {"metadata":{"emulator":{"name":"functions"},"message":"\u001b[1mhttp\u001b[22m function initialized (http://127.0.0.1:5001/e-barangay-b8b52/us-central1/portal)."}}
+[info] i  functions[us-central1-expireUploads]: function ignored because the pubsub emulator does not exist or is not running. {"metadata":{"emulator":{"name":"functions"},"message":"function ignored because the pubsub emulator does not exist or is not running."}}
+[debug] [2026-12-15T00:52:54.546Z] Could not find VSCode notification endpoint: TypeError: fetch failed. If you are not running the Firebase SQL Connect VSCode extension, this is expected and not an issue.
+[info] 
+┌─────────────────────────────────────────────────────────────┐
+│ ✔  All emulators ready! It is now safe to connect your app. │
+│ i  View Emulator UI at http://127.0.0.1:4000/               │
+└─────────────────────────────────────────────────────────────┘
+
+┌────────────────┬────────────────┬──────────────────────────────────┐
+│ Emulator       │ Host:Port      │ View in Emulator UI              │
+├────────────────┼────────────────┼──────────────────────────────────┤
+│ Authentication │ 127.0.0.1:9099 │ http://127.0.0.1:4000/auth       │
+├────────────────┼────────────────┼──────────────────────────────────┤
+│ Functions      │ 127.0.0.1:5001 │ http://127.0.0.1:4000/functions  │
+├────────────────┼────────────────┼──────────────────────────────────┤
+│ Firestore      │ 127.0.0.1:8080 │ http://127.0.0.1:4000/firestore  │
+├────────────────┼────────────────┼──────────────────────────────────┤
+│ Hosting        │ 127.0.0.1:5000 │ n/a                              │
+├────────────────┼────────────────┼──────────────────────────────────┤
+│ Extensions     │ 127.0.0.1:5001 │ http://127.0.0.1:4000/extensions │
+└────────────────┴────────────────┴──────────────────────────────────┘
+  Emulator Hub host: 127.0.0.1 port: 4400
+  Other reserved ports: 4500, 9150
+┌─────────────────────────┬───────────────┬─────────────────────┐
+│ Extension Instance Name │ Extension Ref │ View in Emulator UI │
+└─────────────────────────┴───────────────┴─────────────────────┘
+Issues? Report them at https://github.com/firebase/firebase-tools/issues and attach the *-debug.log files.
+ 
+[debug] [2026-12-15T00:55:50.454Z] Dec 15, 2026 8:55:50 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:55:50 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:55:52.667Z] Dec 15, 2026 8:55:52 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:55:52 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:55:52.668Z] Dec 15, 2026 8:55:52 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:55:52 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:55:52.855Z] Dec 15, 2026 8:55:52 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:55:52 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:55:59.630Z] Dec 15, 2026 8:55:59 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:55:59 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:55:59.753Z] Dec 15, 2026 8:55:59 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:55:59 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:56:02.533Z] Dec 15, 2026 8:56:02 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:56:02 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:56:02.601Z] Dec 15, 2026 8:56:02 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:56:02 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:56:03.863Z] Dec 15, 2026 8:56:03 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:56:03 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:56:05.075Z] Dec 15, 2026 8:56:05 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:56:05 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:56:08.907Z] Dec 15, 2026 8:56:08 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:56:08 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:56:11.336Z] Dec 15, 2026 8:56:11 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:56:11 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:56:23.822Z] [work-queue] {"queuedWork":["/e-barangay-b8b52/us-central1/portal-2026-12-15T00:56:23.822Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-15T00:56:23.822Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/e-barangay-b8b52/us-central1/portal-2026-12-15T00:56:23.822Z"],"workRunningCount":1}
+[debug] [2026-12-15T00:56:23.823Z] Accepted request OPTIONS /e-barangay-b8b52/us-central1/portal --> us-central1-portal
+[debug] [2026-12-15T00:56:23.827Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-15T00:56:23.828Z] [functions] Got req.url=/e-barangay-b8b52/us-central1/portal, mapping to path=/ {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/e-barangay-b8b52/us-central1/portal, mapping to path=/"}}
+[debug] [2026-12-15T00:56:24.941Z] [worker-pool] addWorker(us-central1-portal) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] addWorker(us-central1-portal)"}}
+[debug] [2026-12-15T00:56:24.942Z] [worker-pool] Adding worker with key us-central1-portal, total=1 {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] Adding worker with key us-central1-portal, total=1"}}
+[info] >  (node:35784) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead. {"user":"(node:35784) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.","metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"\u001b[90m> \u001b[39m (node:35784) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead."}}
+[info] >  (Use `node --trace-deprecation ...` to show where the warning was created) {"user":"(Use `node --trace-deprecation ...` to show where the warning was created)","metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"\u001b[90m> \u001b[39m (Use `node --trace-deprecation ...` to show where the warning was created)"}}
+[debug] [2026-12-15T00:56:29.230Z] [runtime-status] [35784] Resolved module firebase-admin {"declared":true,"installed":true,"version":"13.10.0","resolution":"C:\\Users\\ASUS\\Downloads\\e-barangay-simple\\functions\\node_modules\\firebase-admin\\lib\\index.js"} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"[runtime-status] [35784] Resolved module firebase-admin {\"declared\":true,\"installed\":true,\"version\":\"13.10.0\",\"resolution\":\"C:\\\\Users\\\\ASUS\\\\Downloads\\\\e-barangay-simple\\\\functions\\\\node_modules\\\\firebase-admin\\\\lib\\\\index.js\"}"}}
+[debug] [2026-12-15T00:56:29.234Z] [runtime-status] [35784] Resolved module firebase-functions {"declared":true,"installed":true,"version":"6.6.0","resolution":"C:\\Users\\ASUS\\Downloads\\e-barangay-simple\\functions\\node_modules\\firebase-functions\\lib\\v2\\index.js"} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"[runtime-status] [35784] Resolved module firebase-functions {\"declared\":true,\"installed\":true,\"version\":\"6.6.0\",\"resolution\":\"C:\\\\Users\\\\ASUS\\\\Downloads\\\\e-barangay-simple\\\\functions\\\\node_modules\\\\firebase-functions\\\\lib\\\\v2\\\\index.js\"}"}}
+[debug] [2026-12-15T00:56:29.235Z] [runtime-status] [35784] Outgoing network have been stubbed. [{"name":"http","status":"mocked"},{"name":"http","status":"mocked"},{"name":"https","status":"mocked"},{"name":"https","status":"mocked"},{"name":"net","status":"mocked"}] {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"[runtime-status] [35784] Outgoing network have been stubbed. [{\"name\":\"http\",\"status\":\"mocked\"},{\"name\":\"http\",\"status\":\"mocked\"},{\"name\":\"https\",\"status\":\"mocked\"},{\"name\":\"https\",\"status\":\"mocked\"},{\"name\":\"net\",\"status\":\"mocked\"}]"}}
+[debug] [2026-12-15T00:56:29.236Z] [runtime-status] [35784] Resolved module firebase-functions {"declared":true,"installed":true,"version":"6.6.0","resolution":"C:\\Users\\ASUS\\Downloads\\e-barangay-simple\\functions\\node_modules\\firebase-functions\\lib\\v2\\index.js"} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"[runtime-status] [35784] Resolved module firebase-functions {\"declared\":true,\"installed\":true,\"version\":\"6.6.0\",\"resolution\":\"C:\\\\Users\\\\ASUS\\\\Downloads\\\\e-barangay-simple\\\\functions\\\\node_modules\\\\firebase-functions\\\\lib\\\\v2\\\\index.js\"}"}}
+[debug] [2026-12-15T00:56:29.777Z] [runtime-status] [35784] Resolved module firebase-admin {"declared":true,"installed":true,"version":"13.10.0","resolution":"C:\\Users\\ASUS\\Downloads\\e-barangay-simple\\functions\\node_modules\\firebase-admin\\lib\\index.js"} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"[runtime-status] [35784] Resolved module firebase-admin {\"declared\":true,\"installed\":true,\"version\":\"13.10.0\",\"resolution\":\"C:\\\\Users\\\\ASUS\\\\Downloads\\\\e-barangay-simple\\\\functions\\\\node_modules\\\\firebase-admin\\\\lib\\\\index.js\"}"}}
+[debug] [2026-12-15T00:56:29.783Z] [runtime-status] [35784] Resolved module firebase-functions {"declared":true,"installed":true,"version":"6.6.0","resolution":"C:\\Users\\ASUS\\Downloads\\e-barangay-simple\\functions\\node_modules\\firebase-functions\\lib\\v2\\index.js"} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"[runtime-status] [35784] Resolved module firebase-functions {\"declared\":true,\"installed\":true,\"version\":\"6.6.0\",\"resolution\":\"C:\\\\Users\\\\ASUS\\\\Downloads\\\\e-barangay-simple\\\\functions\\\\node_modules\\\\firebase-functions\\\\lib\\\\v2\\\\index.js\"}"}}
+[debug] [2026-12-15T00:56:30.186Z] [runtime-status] [35784] firebase-admin has been stubbed. {"adminResolution":{"declared":true,"installed":true,"version":"13.10.0","resolution":"C:\\Users\\ASUS\\Downloads\\e-barangay-simple\\functions\\node_modules\\firebase-admin\\lib\\index.js"}} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"[runtime-status] [35784] firebase-admin has been stubbed. {\"adminResolution\":{\"declared\":true,\"installed\":true,\"version\":\"13.10.0\",\"resolution\":\"C:\\\\Users\\\\ASUS\\\\Downloads\\\\e-barangay-simple\\\\functions\\\\node_modules\\\\firebase-admin\\\\lib\\\\index.js\"}}"}}
+[debug] [2026-12-15T00:56:30.606Z] [runtime-status] [35784] Functions runtime initialized. {"cwd":"C:\\Users\\ASUS\\Downloads\\e-barangay-simple\\functions","node_version":"24.13.1"} {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"[runtime-status] [35784] Functions runtime initialized. {\"cwd\":\"C:\\\\Users\\\\ASUS\\\\Downloads\\\\e-barangay-simple\\\\functions\",\"node_version\":\"24.13.1\"}"}}
+[debug] [2026-12-15T00:56:30.608Z] [runtime-status] [35784] Listening to port: \\?\pipe\fire_emu_eedd6c96f82ad8e4 {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"[runtime-status] [35784] Listening to port: \\\\?\\pipe\\fire_emu_eedd6c96f82ad8e4"}}
+[debug] [2026-12-15T00:56:30.617Z] [worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"[worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: IDLE"}}
+[debug] [2026-12-15T00:56:30.617Z] [worker-pool] submitRequest(triggerId=us-central1-portal) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-portal)"}}
+[info] i  functions: Beginning execution of "us-central1-portal" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Beginning execution of \"us-central1-portal\""}}
+[debug] [2026-12-15T00:56:30.618Z] [worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"[worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: BUSY"}}
+[debug] [2026-12-15T00:56:30.625Z] Finishing up request with event=pause {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finishing up request with event=pause"}}
+[info] i  functions: Finished "us-central1-portal" in 8.0693ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finished \"us-central1-portal\" in 8.0693ms"}}
+[debug] [2026-12-15T00:56:30.627Z] [worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"[worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: IDLE"}}
+[debug] [2026-12-15T00:56:30.628Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finishing up request with event=finish"}}
+[debug] [2026-12-15T00:56:30.628Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-15T00:56:30.628Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-15T00:56:30.630Z] [work-queue] {"queuedWork":["/e-barangay-b8b52/us-central1/portal-2026-12-15T00:56:30.630Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-15T00:56:30.630Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/e-barangay-b8b52/us-central1/portal-2026-12-15T00:56:30.630Z"],"workRunningCount":1}
+[debug] [2026-12-15T00:56:30.631Z] Accepted request POST /e-barangay-b8b52/us-central1/portal --> us-central1-portal
+[debug] [2026-12-15T00:56:30.631Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-15T00:56:30.632Z] [functions] Got req.url=/e-barangay-b8b52/us-central1/portal, mapping to path=/ {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/e-barangay-b8b52/us-central1/portal, mapping to path=/"}}
+[debug] [2026-12-15T00:56:30.632Z] [worker-pool] submitRequest(triggerId=us-central1-portal) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-portal)"}}
+[info] i  functions: Beginning execution of "us-central1-portal" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Beginning execution of \"us-central1-portal\""}}
+[debug] [2026-12-15T00:56:30.632Z] [worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"[worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: BUSY"}}
+[info] >  {"verifications":{"app":"MISSING","auth":"VALID"},"logging.googleapis.com/labels":{"firebase-log-type":"callable-request-verification"},"severity":"DEBUG","message":"Callable request verification passed"} {"user":{"verifications":{"app":"MISSING","auth":"VALID"},"logging.googleapis.com/labels":{"firebase-log-type":"callable-request-verification"},"severity":"DEBUG","message":"Callable request verification passed"},"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"\u001b[90m> \u001b[39m {\"verifications\":{\"app\":\"MISSING\",\"auth\":\"VALID\"},\"logging.googleapis.com/labels\":{\"firebase-log-type\":\"callable-request-verification\"},\"severity\":\"DEBUG\",\"message\":\"Callable request verification passed\"}"}}
+[debug] [2026-12-15T00:56:35.289Z] Dec 15, 2026 8:56:35 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:56:35 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:56:35.590Z] Finishing up request with event=pause {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finishing up request with event=pause"}}
+[info] i  functions: Finished "us-central1-portal" in 4958.0803ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finished \"us-central1-portal\" in 4958.0803ms"}}
+[debug] [2026-12-15T00:56:35.591Z] [worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"[worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: IDLE"}}
+[debug] [2026-12-15T00:56:35.592Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finishing up request with event=finish"}}
+[debug] [2026-12-15T00:56:35.592Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-15T00:56:35.592Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-15T00:56:39.134Z] Dec 15, 2026 8:56:39 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:56:39 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:56:39.249Z] Dec 15, 2026 8:56:39 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:56:39 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:56:39.303Z] Dec 15, 2026 8:56:39 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:56:39 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:56:42.312Z] Dec 15, 2026 8:56:42 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:56:42 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:56:42.360Z] Dec 15, 2026 8:56:42 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:56:42 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:56:43.529Z] Dec 15, 2026 8:56:43 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:56:43 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:56:43.790Z] Dec 15, 2026 8:56:43 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:56:43 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:56:43.812Z] Dec 15, 2026 8:56:43 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:56:43 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:56:44.197Z] Dec 15, 2026 8:56:44 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:56:44 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:56:44.520Z] Dec 15, 2026 8:56:44 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:56:44 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:56:47.240Z] Dec 15, 2026 8:56:47 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:56:47 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:56:47.248Z] Dec 15, 2026 8:56:47 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:56:47 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:56:47.250Z] Dec 15, 2026 8:56:47 AM com.google.cloud.datastore.emulator.firestore.webchannel.FirestoreV1WebChannelAdapter$FirestoreListenHandler onClose
+INFO: channel closed
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:56:47 AM com.google.cloud.datastore.emulator.firestore.webchannel.FirestoreV1WebChannelAdapter$FirestoreListenHandler onClose\r\nINFO: channel closed\r\n"}}
+[debug] [2026-12-15T00:56:47.468Z] Dec 15, 2026 8:56:47 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:56:47 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:56:47.680Z] Dec 15, 2026 8:56:47 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:56:47 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:56:51.325Z] Dec 15, 2026 8:56:51 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:56:51 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:56:52.447Z] Dec 15, 2026 8:56:52 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:56:52 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:57:07.501Z] Dec 15, 2026 8:57:07 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:57:07 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:57:07.507Z] Dec 15, 2026 8:57:07 AM com.google.cloud.datastore.emulator.firestore.webchannel.FirestoreV1WebChannelAdapter$FirestoreListenHandler onClose
+INFO: channel closed
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:57:07 AM com.google.cloud.datastore.emulator.firestore.webchannel.FirestoreV1WebChannelAdapter$FirestoreListenHandler onClose\r\nINFO: channel closed\r\n"}}
+[debug] [2026-12-15T00:57:07.630Z] Dec 15, 2026 8:57:07 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:57:07 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:57:07.713Z] Dec 15, 2026 8:57:07 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+Dec 15, 2026 8:57:07 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:57:07 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\nDec 15, 2026 8:57:07 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:57:07.874Z] Dec 15, 2026 8:57:07 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:57:07 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:57:07.877Z] Dec 15, 2026 8:57:07 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+Dec 15, 2026 8:57:07 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:57:07 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\nDec 15, 2026 8:57:07 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:57:07.878Z] Dec 15, 2026 8:57:07 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:57:07 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:57:07.887Z] Dec 15, 2026 8:57:07 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:57:07 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:57:07.891Z] Dec 15, 2026 8:57:07 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:57:07 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:57:07.892Z] Dec 15, 2026 8:57:07 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:57:07 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:57:07.893Z] Dec 15, 2026 8:57:07 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+Dec 15, 2026 8:57:07 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:57:07 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\nDec 15, 2026 8:57:07 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:57:07.893Z] Dec 15, 2026 8:57:07 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:57:07 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:57:08.020Z] Dec 15, 2026 8:57:08 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:57:08 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:57:17.348Z] Dec 15, 2026 8:57:17 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:57:17 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:57:17.701Z] Dec 15, 2026 8:57:17 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:57:17 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:57:19.593Z] Dec 15, 2026 8:57:19 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:57:19 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:57:19.696Z] Dec 15, 2026 8:57:19 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:57:19 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:57:19.697Z] Dec 15, 2026 8:57:19 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:57:19 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:57:19.704Z] Dec 15, 2026 8:57:19 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:57:19 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:57:19.705Z] Dec 15, 2026 8:57:19 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:57:19 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:57:19.710Z] Dec 15, 2026 8:57:19 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:57:19 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:57:19.713Z] Dec 15, 2026 8:57:19 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+Dec 15, 2026 8:57:19 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:57:19 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\nDec 15, 2026 8:57:19 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:58:19.799Z] Dec 15, 2026 8:58:19 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:58:19 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:58:51.365Z] Dec 15, 2026 8:58:51 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:58:51 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:58:51.773Z] Dec 15, 2026 8:58:51 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:58:51 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:58:51.788Z] Dec 15, 2026 8:58:51 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:58:51 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:58:53.374Z] Dec 15, 2026 8:58:53 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:58:53 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:58:53.792Z] Dec 15, 2026 8:58:53 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:58:53 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:58:54.024Z] Dec 15, 2026 8:58:54 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:58:54 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:59:01.447Z] Dec 15, 2026 8:59:01 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:59:01 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:59:01.448Z] Dec 15, 2026 8:59:01 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:59:01 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:59:01.457Z] Dec 15, 2026 8:59:01 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:59:01 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:59:01.465Z] Dec 15, 2026 8:59:01 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:59:01 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:59:01.475Z] Dec 15, 2026 8:59:01 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+Dec 15, 2026 8:59:01 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+Dec 15, 2026 8:59:01 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:59:01 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\nDec 15, 2026 8:59:01 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\nDec 15, 2026 8:59:01 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:59:31.261Z] Dec 15, 2026 8:59:31 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+Dec 15, 2026 8:59:31 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:59:31 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\nDec 15, 2026 8:59:31 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:59:31.274Z] Dec 15, 2026 8:59:31 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+Dec 15, 2026 8:59:31 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+Dec 15, 2026 8:59:31 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:59:31 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\nDec 15, 2026 8:59:31 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\nDec 15, 2026 8:59:31 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:59:31.275Z] Dec 15, 2026 8:59:31 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:59:31 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:59:31.275Z] Dec 15, 2026 8:59:31 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:59:31 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:59:40.754Z] Dec 15, 2026 8:59:40 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:59:40 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:59:41.557Z] Dec 15, 2026 8:59:41 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:59:41 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:59:41.682Z] Dec 15, 2026 8:59:41 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:59:41 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:59:55.195Z] Dec 15, 2026 8:59:55 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:59:55 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:59:55.320Z] Dec 15, 2026 8:59:55 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:59:55 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:59:55.344Z] Dec 15, 2026 8:59:55 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:59:55 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:59:58.911Z] Dec 15, 2026 8:59:58 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:59:58 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T00:59:58.999Z] Dec 15, 2026 8:59:58 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 8:59:58 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:00:00.013Z] Dec 15, 2026 9:00:00 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:00:00 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:00:00.155Z] Dec 15, 2026 9:00:00 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:00:00 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:00:04.152Z] Dec 15, 2026 9:00:04 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:00:04 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:00:04.279Z] Dec 15, 2026 9:00:04 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:00:04 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:00:07.139Z] Dec 15, 2026 9:00:07 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:00:07 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:00:07.206Z] Dec 15, 2026 9:00:07 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:00:07 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:00:08.336Z] Dec 15, 2026 9:00:08 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:00:08 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:00:08.471Z] Dec 15, 2026 9:00:08 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:00:08 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:00:20.316Z] Dec 15, 2026 9:00:20 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:00:20 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:00:20.342Z] Dec 15, 2026 9:00:20 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:00:20 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:01:05.371Z] Dec 15, 2026 9:01:05 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:01:05 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:02:05.385Z] Dec 15, 2026 9:02:05 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:02:05 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:03:20.401Z] Dec 15, 2026 9:03:20 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:03:20 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:04:20.416Z] Dec 15, 2026 9:04:20 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:04:20 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:05:10.915Z] Dec 15, 2026 9:05:10 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:05:10 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:05:11.179Z] Dec 15, 2026 9:05:11 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:05:11 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:05:11.277Z] Dec 15, 2026 9:05:11 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:05:11 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:05:11.424Z] Dec 15, 2026 9:05:11 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:05:11 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:05:12.969Z] Dec 15, 2026 9:05:12 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:05:12 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:05:13.322Z] Dec 15, 2026 9:05:13 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:05:13 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:05:14.552Z] Dec 15, 2026 9:05:14 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:05:14 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:05:14.623Z] Dec 15, 2026 9:05:14 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:05:14 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:05:14.628Z] Dec 15, 2026 9:05:14 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+Dec 15, 2026 9:05:14 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:05:14 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\nDec 15, 2026 9:05:14 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:05:14.630Z] Dec 15, 2026 9:05:14 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:05:14 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:05:14.634Z] Dec 15, 2026 9:05:14 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+Dec 15, 2026 9:05:14 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:05:14 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\nDec 15, 2026 9:05:14 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:05:14.641Z] Dec 15, 2026 9:05:14 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+Dec 15, 2026 9:05:14 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:05:14 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\nDec 15, 2026 9:05:14 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:05:30.858Z] Dec 15, 2026 9:05:30 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:05:30 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:05:31.011Z] Dec 15, 2026 9:05:31 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:05:31 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:05:43.057Z] Dec 15, 2026 9:05:43 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:05:43 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:05:43.100Z] Dec 15, 2026 9:05:43 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:05:43 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:05:53.036Z] Dec 15, 2026 9:05:53 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:05:53 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:05:53.049Z] Dec 15, 2026 9:05:53 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:05:53 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:06:23.064Z] Dec 15, 2026 9:06:23 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:06:23 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:06:48.762Z] Dec 15, 2026 9:06:48 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:06:48 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:06:48.937Z] Dec 15, 2026 9:06:48 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:06:48 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:06:52.487Z] Dec 15, 2026 9:06:52 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:06:52 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:06:52.564Z] Dec 15, 2026 9:06:52 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:06:52 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:06:53.362Z] Dec 15, 2026 9:06:53 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:06:53 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:06:53.428Z] Dec 15, 2026 9:06:53 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:06:53 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:06:54.334Z] Dec 15, 2026 9:06:54 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:06:54 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:06:54.437Z] Dec 15, 2026 9:06:54 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:06:54 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:06:56.333Z] Dec 15, 2026 9:06:56 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:06:56 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:06:56.397Z] Dec 15, 2026 9:06:56 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:06:56 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:06:57.175Z] Dec 15, 2026 9:06:57 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:06:57 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:06:57.264Z] Dec 15, 2026 9:06:57 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:06:57 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:07:10.821Z] Dec 15, 2026 9:07:10 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:07:10 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:07:11.014Z] Dec 15, 2026 9:07:11 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:07:11 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:07:11.066Z] Dec 15, 2026 9:07:11 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:07:11 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:07:11.162Z] Dec 15, 2026 9:07:11 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:07:11 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:07:11.181Z] Dec 15, 2026 9:07:11 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:07:11 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:07:12.379Z] Dec 15, 2026 9:07:12 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:07:12 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:07:12.486Z] Dec 15, 2026 9:07:12 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+Dec 15, 2026 9:07:12 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:07:12 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\nDec 15, 2026 9:07:12 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:07:12.487Z] Dec 15, 2026 9:07:12 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:07:12 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:07:12.489Z] Dec 15, 2026 9:07:12 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:07:12 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:07:12.492Z] Dec 15, 2026 9:07:12 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:07:12 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:08:14.523Z] Dec 15, 2026 9:08:14 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:08:14 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:08:26.522Z] Dec 15, 2026 9:08:26 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:08:26 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:08:26.701Z] Dec 15, 2026 9:08:26 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:08:26 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:08:26.702Z] Dec 15, 2026 9:08:26 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+Dec 15, 2026 9:08:26 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:08:26 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\nDec 15, 2026 9:08:26 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:08:26.703Z] Dec 15, 2026 9:08:26 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:08:26 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:08:26.706Z] Dec 15, 2026 9:08:26 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:08:26 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:08:30.531Z] Dec 15, 2026 9:08:30 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:08:30 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:08:31.819Z] Dec 15, 2026 9:08:31 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:08:31 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:08:31.847Z] Dec 15, 2026 9:08:31 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:08:31 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:08:35.566Z] Dec 15, 2026 9:08:35 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:08:35 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:08:35.696Z] Dec 15, 2026 9:08:35 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:08:35 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:08:36.601Z] [work-queue] {"queuedWork":["/e-barangay-b8b52/us-central1/portal-2026-12-15T01:08:36.600Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-15T01:08:36.602Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/e-barangay-b8b52/us-central1/portal-2026-12-15T01:08:36.600Z"],"workRunningCount":1}
+[debug] [2026-12-15T01:08:36.602Z] Accepted request OPTIONS /e-barangay-b8b52/us-central1/portal --> us-central1-portal
+[debug] [2026-12-15T01:08:36.620Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-15T01:08:36.622Z] [functions] Got req.url=/e-barangay-b8b52/us-central1/portal, mapping to path=/ {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/e-barangay-b8b52/us-central1/portal, mapping to path=/"}}
+[debug] [2026-12-15T01:08:36.623Z] [worker-pool] submitRequest(triggerId=us-central1-portal) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-portal)"}}
+[info] i  functions: Beginning execution of "us-central1-portal" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Beginning execution of \"us-central1-portal\""}}
+[debug] [2026-12-15T01:08:36.626Z] [worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"[worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: BUSY"}}
+[debug] [2026-12-15T01:08:36.647Z] Finishing up request with event=pause {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finishing up request with event=pause"}}
+[info] i  functions: Finished "us-central1-portal" in 21.0646ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finished \"us-central1-portal\" in 21.0646ms"}}
+[debug] [2026-12-15T01:08:36.648Z] [worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"[worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: IDLE"}}
+[debug] [2026-12-15T01:08:36.649Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finishing up request with event=finish"}}
+[debug] [2026-12-15T01:08:36.650Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-15T01:08:36.651Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-15T01:08:36.652Z] [work-queue] {"queuedWork":["/e-barangay-b8b52/us-central1/portal-2026-12-15T01:08:36.652Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-15T01:08:36.652Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/e-barangay-b8b52/us-central1/portal-2026-12-15T01:08:36.652Z"],"workRunningCount":1}
+[debug] [2026-12-15T01:08:36.652Z] Accepted request POST /e-barangay-b8b52/us-central1/portal --> us-central1-portal
+[debug] [2026-12-15T01:08:36.654Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-15T01:08:36.654Z] [functions] Got req.url=/e-barangay-b8b52/us-central1/portal, mapping to path=/ {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/e-barangay-b8b52/us-central1/portal, mapping to path=/"}}
+[debug] [2026-12-15T01:08:36.654Z] [worker-pool] submitRequest(triggerId=us-central1-portal) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-portal)"}}
+[info] i  functions: Beginning execution of "us-central1-portal" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Beginning execution of \"us-central1-portal\""}}
+[debug] [2026-12-15T01:08:36.655Z] [worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"[worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: BUSY"}}
+[info] >  {"verifications":{"app":"MISSING","auth":"VALID"},"logging.googleapis.com/labels":{"firebase-log-type":"callable-request-verification"},"severity":"DEBUG","message":"Callable request verification passed"} {"user":{"verifications":{"app":"MISSING","auth":"VALID"},"logging.googleapis.com/labels":{"firebase-log-type":"callable-request-verification"},"severity":"DEBUG","message":"Callable request verification passed"},"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"\u001b[90m> \u001b[39m {\"verifications\":{\"app\":\"MISSING\",\"auth\":\"VALID\"},\"logging.googleapis.com/labels\":{\"firebase-log-type\":\"callable-request-verification\"},\"severity\":\"DEBUG\",\"message\":\"Callable request verification passed\"}"}}
+[debug] [2026-12-15T01:08:36.917Z] Finishing up request with event=pause {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finishing up request with event=pause"}}
+[info] i  functions: Finished "us-central1-portal" in 262.8734ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finished \"us-central1-portal\" in 262.8734ms"}}
+[debug] [2026-12-15T01:08:36.918Z] [worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"[worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: IDLE"}}
+[debug] [2026-12-15T01:08:36.919Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finishing up request with event=finish"}}
+[debug] [2026-12-15T01:08:36.919Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-15T01:08:36.919Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-15T01:08:39.219Z] [work-queue] {"queuedWork":["/e-barangay-b8b52/us-central1/portal-2026-12-15T01:08:39.218Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-15T01:08:39.219Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/e-barangay-b8b52/us-central1/portal-2026-12-15T01:08:39.218Z"],"workRunningCount":1}
+[debug] [2026-12-15T01:08:39.219Z] Accepted request POST /e-barangay-b8b52/us-central1/portal --> us-central1-portal
+[debug] [2026-12-15T01:08:39.220Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-15T01:08:39.220Z] [functions] Got req.url=/e-barangay-b8b52/us-central1/portal, mapping to path=/ {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/e-barangay-b8b52/us-central1/portal, mapping to path=/"}}
+[debug] [2026-12-15T01:08:39.220Z] [worker-pool] submitRequest(triggerId=us-central1-portal) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-portal)"}}
+[info] i  functions: Beginning execution of "us-central1-portal" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Beginning execution of \"us-central1-portal\""}}
+[debug] [2026-12-15T01:08:39.221Z] [worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"[worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: BUSY"}}
+[info] >  {"verifications":{"app":"MISSING","auth":"VALID"},"logging.googleapis.com/labels":{"firebase-log-type":"callable-request-verification"},"severity":"DEBUG","message":"Callable request verification passed"} {"user":{"verifications":{"app":"MISSING","auth":"VALID"},"logging.googleapis.com/labels":{"firebase-log-type":"callable-request-verification"},"severity":"DEBUG","message":"Callable request verification passed"},"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"\u001b[90m> \u001b[39m {\"verifications\":{\"app\":\"MISSING\",\"auth\":\"VALID\"},\"logging.googleapis.com/labels\":{\"firebase-log-type\":\"callable-request-verification\"},\"severity\":\"DEBUG\",\"message\":\"Callable request verification passed\"}"}}
+[debug] [2026-12-15T01:08:39.287Z] Finishing up request with event=pause {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finishing up request with event=pause"}}
+[info] i  functions: Finished "us-central1-portal" in 66.2496ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finished \"us-central1-portal\" in 66.2496ms"}}
+[debug] [2026-12-15T01:08:39.288Z] [worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"[worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: IDLE"}}
+[debug] [2026-12-15T01:08:39.288Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finishing up request with event=finish"}}
+[debug] [2026-12-15T01:08:39.288Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-15T01:08:39.288Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-15T01:08:40.279Z] [work-queue] {"queuedWork":["/e-barangay-b8b52/us-central1/portal-2026-12-15T01:08:40.279Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-15T01:08:40.279Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/e-barangay-b8b52/us-central1/portal-2026-12-15T01:08:40.279Z"],"workRunningCount":1}
+[debug] [2026-12-15T01:08:40.279Z] Accepted request POST /e-barangay-b8b52/us-central1/portal --> us-central1-portal
+[debug] [2026-12-15T01:08:40.281Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-15T01:08:40.281Z] [functions] Got req.url=/e-barangay-b8b52/us-central1/portal, mapping to path=/ {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/e-barangay-b8b52/us-central1/portal, mapping to path=/"}}
+[debug] [2026-12-15T01:08:40.281Z] [worker-pool] submitRequest(triggerId=us-central1-portal) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-portal)"}}
+[info] i  functions: Beginning execution of "us-central1-portal" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Beginning execution of \"us-central1-portal\""}}
+[debug] [2026-12-15T01:08:40.282Z] [worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"[worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: BUSY"}}
+[info] >  {"verifications":{"app":"MISSING","auth":"VALID"},"logging.googleapis.com/labels":{"firebase-log-type":"callable-request-verification"},"severity":"DEBUG","message":"Callable request verification passed"} {"user":{"verifications":{"app":"MISSING","auth":"VALID"},"logging.googleapis.com/labels":{"firebase-log-type":"callable-request-verification"},"severity":"DEBUG","message":"Callable request verification passed"},"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"\u001b[90m> \u001b[39m {\"verifications\":{\"app\":\"MISSING\",\"auth\":\"VALID\"},\"logging.googleapis.com/labels\":{\"firebase-log-type\":\"callable-request-verification\"},\"severity\":\"DEBUG\",\"message\":\"Callable request verification passed\"}"}}
+[debug] [2026-12-15T01:08:40.320Z] Finishing up request with event=pause {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finishing up request with event=pause"}}
+[info] i  functions: Finished "us-central1-portal" in 38.4172ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finished \"us-central1-portal\" in 38.4172ms"}}
+[debug] [2026-12-15T01:08:40.320Z] [worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"[worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: IDLE"}}
+[debug] [2026-12-15T01:08:40.321Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finishing up request with event=finish"}}
+[debug] [2026-12-15T01:08:40.321Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-15T01:08:40.321Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-15T01:08:43.964Z] [work-queue] {"queuedWork":["/e-barangay-b8b52/us-central1/portal-2026-12-15T01:08:43.963Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-15T01:08:43.964Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/e-barangay-b8b52/us-central1/portal-2026-12-15T01:08:43.963Z"],"workRunningCount":1}
+[debug] [2026-12-15T01:08:43.964Z] Accepted request OPTIONS /e-barangay-b8b52/us-central1/portal --> us-central1-portal
+[debug] [2026-12-15T01:08:43.966Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-15T01:08:43.966Z] [functions] Got req.url=/e-barangay-b8b52/us-central1/portal, mapping to path=/ {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/e-barangay-b8b52/us-central1/portal, mapping to path=/"}}
+[debug] [2026-12-15T01:08:43.966Z] [worker-pool] submitRequest(triggerId=us-central1-portal) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-portal)"}}
+[info] i  functions: Beginning execution of "us-central1-portal" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Beginning execution of \"us-central1-portal\""}}
+[debug] [2026-12-15T01:08:43.966Z] [worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"[worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: BUSY"}}
+[debug] [2026-12-15T01:08:43.969Z] Finishing up request with event=pause {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finishing up request with event=pause"}}
+[info] i  functions: Finished "us-central1-portal" in 2.4537ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finished \"us-central1-portal\" in 2.4537ms"}}
+[debug] [2026-12-15T01:08:43.969Z] [worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"[worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: IDLE"}}
+[debug] [2026-12-15T01:08:43.969Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finishing up request with event=finish"}}
+[debug] [2026-12-15T01:08:43.969Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-15T01:08:43.969Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-15T01:08:43.970Z] [work-queue] {"queuedWork":["/e-barangay-b8b52/us-central1/portal-2026-12-15T01:08:43.970Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-15T01:08:43.970Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/e-barangay-b8b52/us-central1/portal-2026-12-15T01:08:43.970Z"],"workRunningCount":1}
+[debug] [2026-12-15T01:08:43.970Z] Accepted request POST /e-barangay-b8b52/us-central1/portal --> us-central1-portal
+[debug] [2026-12-15T01:08:43.971Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-15T01:08:43.971Z] [functions] Got req.url=/e-barangay-b8b52/us-central1/portal, mapping to path=/ {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/e-barangay-b8b52/us-central1/portal, mapping to path=/"}}
+[debug] [2026-12-15T01:08:43.971Z] [worker-pool] submitRequest(triggerId=us-central1-portal) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-portal)"}}
+[info] i  functions: Beginning execution of "us-central1-portal" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Beginning execution of \"us-central1-portal\""}}
+[debug] [2026-12-15T01:08:43.971Z] [worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"[worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: BUSY"}}
+[info] >  {"verifications":{"app":"MISSING","auth":"VALID"},"logging.googleapis.com/labels":{"firebase-log-type":"callable-request-verification"},"severity":"DEBUG","message":"Callable request verification passed"} {"user":{"verifications":{"app":"MISSING","auth":"VALID"},"logging.googleapis.com/labels":{"firebase-log-type":"callable-request-verification"},"severity":"DEBUG","message":"Callable request verification passed"},"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"\u001b[90m> \u001b[39m {\"verifications\":{\"app\":\"MISSING\",\"auth\":\"VALID\"},\"logging.googleapis.com/labels\":{\"firebase-log-type\":\"callable-request-verification\"},\"severity\":\"DEBUG\",\"message\":\"Callable request verification passed\"}"}}
+[debug] [2026-12-15T01:08:44.019Z] Finishing up request with event=pause {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finishing up request with event=pause"}}
+[info] i  functions: Finished "us-central1-portal" in 48.1412ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finished \"us-central1-portal\" in 48.1412ms"}}
+[debug] [2026-12-15T01:08:44.020Z] [worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"[worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: IDLE"}}
+[debug] [2026-12-15T01:08:44.020Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finishing up request with event=finish"}}
+[debug] [2026-12-15T01:08:44.020Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-15T01:08:44.020Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-15T01:08:48.820Z] Dec 15, 2026 9:08:48 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+Dec 15, 2026 9:08:48 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+Dec 15, 2026 9:08:48 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:08:48 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\nDec 15, 2026 9:08:48 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\nDec 15, 2026 9:08:48 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:08:48.823Z] Dec 15, 2026 9:08:48 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:08:48 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:08:48.826Z] Dec 15, 2026 9:08:48 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:08:48 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:09:05.117Z] Dec 15, 2026 9:09:05 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:09:05 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:09:07.787Z] Dec 15, 2026 9:09:07 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:09:07 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:09:07.792Z] Dec 15, 2026 9:09:07 AM com.google.cloud.datastore.emulator.firestore.webchannel.FirestoreV1WebChannelAdapter$FirestoreListenHandler onClose
+INFO: channel closed
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:09:07 AM com.google.cloud.datastore.emulator.firestore.webchannel.FirestoreV1WebChannelAdapter$FirestoreListenHandler onClose\r\nINFO: channel closed\r\n"}}
+[debug] [2026-12-15T01:09:07.932Z] Dec 15, 2026 9:09:07 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:09:07 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:09:08.093Z] Dec 15, 2026 9:09:08 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:09:08 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:09:08.220Z] Dec 15, 2026 9:09:08 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:09:08 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:10:08.227Z] Dec 15, 2026 9:10:08 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:10:08 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:10:08.231Z] Dec 15, 2026 9:10:08 AM com.google.cloud.datastore.emulator.firestore.webchannel.FirestoreV1WebChannelAdapter$FirestoreListenHandler onClose
+INFO: channel closed
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:10:08 AM com.google.cloud.datastore.emulator.firestore.webchannel.FirestoreV1WebChannelAdapter$FirestoreListenHandler onClose\r\nINFO: channel closed\r\n"}}
+[debug] [2026-12-15T01:11:13.891Z] Dec 15, 2026 9:11:13 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:11:13 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:11:14.055Z] Dec 15, 2026 9:11:14 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:11:14 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:11:28.950Z] Dec 15, 2026 9:11:28 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:11:28 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:11:29.214Z] Dec 15, 2026 9:11:29 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:11:29 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:11:34.483Z] Dec 15, 2026 9:11:34 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:11:34 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:11:40.016Z] Dec 15, 2026 9:11:40 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:11:40 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:11:42.633Z] Dec 15, 2026 9:11:42 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:11:42 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:12:02.676Z] Dec 15, 2026 9:12:02 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:12:02 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:12:02.679Z] Dec 15, 2026 9:12:02 AM com.google.cloud.datastore.emulator.firestore.webchannel.FirestoreV1WebChannelAdapter$FirestoreListenHandler onClose
+INFO: channel closed
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:12:02 AM com.google.cloud.datastore.emulator.firestore.webchannel.FirestoreV1WebChannelAdapter$FirestoreListenHandler onClose\r\nINFO: channel closed\r\n"}}
+[debug] [2026-12-15T01:12:02.771Z] Dec 15, 2026 9:12:02 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:12:02 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:12:02.883Z] Dec 15, 2026 9:12:02 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+Dec 15, 2026 9:12:02 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:12:02 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\nDec 15, 2026 9:12:02 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:12:02.884Z] Dec 15, 2026 9:12:02 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:12:02 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:12:02.888Z] Dec 15, 2026 9:12:02 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:12:02 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:12:02.889Z] Dec 15, 2026 9:12:02 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+Dec 15, 2026 9:12:02 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:12:02 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\nDec 15, 2026 9:12:02 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:13:25.652Z] [work-queue] {"queuedWork":["/e-barangay-b8b52/us-central1/portal-2026-12-15T01:13:25.652Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-15T01:13:25.653Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/e-barangay-b8b52/us-central1/portal-2026-12-15T01:13:25.652Z"],"workRunningCount":1}
+[debug] [2026-12-15T01:13:25.653Z] Accepted request OPTIONS /e-barangay-b8b52/us-central1/portal --> us-central1-portal
+[debug] [2026-12-15T01:13:25.654Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-15T01:13:25.654Z] [functions] Got req.url=/e-barangay-b8b52/us-central1/portal, mapping to path=/ {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/e-barangay-b8b52/us-central1/portal, mapping to path=/"}}
+[debug] [2026-12-15T01:13:25.654Z] [worker-pool] submitRequest(triggerId=us-central1-portal) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-portal)"}}
+[info] i  functions: Beginning execution of "us-central1-portal" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Beginning execution of \"us-central1-portal\""}}
+[debug] [2026-12-15T01:13:25.655Z] [worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"[worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: BUSY"}}
+[debug] [2026-12-15T01:13:25.664Z] Finishing up request with event=pause {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finishing up request with event=pause"}}
+[info] i  functions: Finished "us-central1-portal" in 9.5864ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finished \"us-central1-portal\" in 9.5864ms"}}
+[debug] [2026-12-15T01:13:25.666Z] [worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"[worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: IDLE"}}
+[debug] [2026-12-15T01:13:25.667Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finishing up request with event=finish"}}
+[debug] [2026-12-15T01:13:25.667Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-15T01:13:25.667Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-15T01:13:25.670Z] [work-queue] {"queuedWork":["/e-barangay-b8b52/us-central1/portal-2026-12-15T01:13:25.670Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-15T01:13:25.670Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/e-barangay-b8b52/us-central1/portal-2026-12-15T01:13:25.670Z"],"workRunningCount":1}
+[debug] [2026-12-15T01:13:25.670Z] Accepted request POST /e-barangay-b8b52/us-central1/portal --> us-central1-portal
+[debug] [2026-12-15T01:13:25.672Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-15T01:13:25.672Z] [functions] Got req.url=/e-barangay-b8b52/us-central1/portal, mapping to path=/ {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/e-barangay-b8b52/us-central1/portal, mapping to path=/"}}
+[debug] [2026-12-15T01:13:25.672Z] [worker-pool] submitRequest(triggerId=us-central1-portal) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-portal)"}}
+[info] i  functions: Beginning execution of "us-central1-portal" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Beginning execution of \"us-central1-portal\""}}
+[debug] [2026-12-15T01:13:25.673Z] [worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"[worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: BUSY"}}
+[info] >  {"verifications":{"app":"MISSING","auth":"VALID"},"logging.googleapis.com/labels":{"firebase-log-type":"callable-request-verification"},"severity":"DEBUG","message":"Callable request verification passed"} {"user":{"verifications":{"app":"MISSING","auth":"VALID"},"logging.googleapis.com/labels":{"firebase-log-type":"callable-request-verification"},"severity":"DEBUG","message":"Callable request verification passed"},"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"\u001b[90m> \u001b[39m {\"verifications\":{\"app\":\"MISSING\",\"auth\":\"VALID\"},\"logging.googleapis.com/labels\":{\"firebase-log-type\":\"callable-request-verification\"},\"severity\":\"DEBUG\",\"message\":\"Callable request verification passed\"}"}}
+[debug] [2026-12-15T01:13:31.639Z] Finishing up request with event=pause {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finishing up request with event=pause"}}
+[info] i  functions: Finished "us-central1-portal" in 5965.7778ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finished \"us-central1-portal\" in 5965.7778ms"}}
+[debug] [2026-12-15T01:13:31.640Z] [worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"[worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: IDLE"}}
+[debug] [2026-12-15T01:13:31.640Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finishing up request with event=finish"}}
+[debug] [2026-12-15T01:13:31.640Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-15T01:13:31.640Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-15T01:13:31.649Z] [work-queue] {"queuedWork":["/e-barangay-b8b52/us-central1/portal-2026-12-15T01:13:31.649Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-15T01:13:31.650Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/e-barangay-b8b52/us-central1/portal-2026-12-15T01:13:31.649Z"],"workRunningCount":1}
+[debug] [2026-12-15T01:13:31.650Z] Accepted request OPTIONS /e-barangay-b8b52/us-central1/portal --> us-central1-portal
+[debug] [2026-12-15T01:13:31.652Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-15T01:13:31.653Z] [functions] Got req.url=/e-barangay-b8b52/us-central1/portal, mapping to path=/ {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/e-barangay-b8b52/us-central1/portal, mapping to path=/"}}
+[debug] [2026-12-15T01:13:31.653Z] [worker-pool] submitRequest(triggerId=us-central1-portal) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-portal)"}}
+[info] i  functions: Beginning execution of "us-central1-portal" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Beginning execution of \"us-central1-portal\""}}
+[debug] [2026-12-15T01:13:31.654Z] [worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"[worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: BUSY"}}
+[debug] [2026-12-15T01:13:31.658Z] Finishing up request with event=pause {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finishing up request with event=pause"}}
+[info] i  functions: Finished "us-central1-portal" in 4.5529ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finished \"us-central1-portal\" in 4.5529ms"}}
+[debug] [2026-12-15T01:13:31.659Z] [worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"[worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: IDLE"}}
+[debug] [2026-12-15T01:13:31.659Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finishing up request with event=finish"}}
+[debug] [2026-12-15T01:13:31.659Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-15T01:13:31.659Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-15T01:13:31.660Z] [work-queue] {"queuedWork":["/e-barangay-b8b52/us-central1/portal-2026-12-15T01:13:31.660Z"],"queueLength":1,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-15T01:13:31.660Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":["/e-barangay-b8b52/us-central1/portal-2026-12-15T01:13:31.660Z"],"workRunningCount":1}
+[debug] [2026-12-15T01:13:31.660Z] Accepted request POST /e-barangay-b8b52/us-central1/portal --> us-central1-portal
+[debug] [2026-12-15T01:13:31.662Z] [functions] Runtime ready! Sending request! {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Runtime ready! Sending request!"}}
+[debug] [2026-12-15T01:13:31.662Z] [functions] Got req.url=/e-barangay-b8b52/us-central1/portal, mapping to path=/ {"metadata":{"emulator":{"name":"functions"},"message":"[functions] Got req.url=/e-barangay-b8b52/us-central1/portal, mapping to path=/"}}
+[debug] [2026-12-15T01:13:31.662Z] [worker-pool] submitRequest(triggerId=us-central1-portal) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] submitRequest(triggerId=us-central1-portal)"}}
+[info] i  functions: Beginning execution of "us-central1-portal" {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Beginning execution of \"us-central1-portal\""}}
+[debug] [2026-12-15T01:13:31.663Z] [worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: BUSY {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"[worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: BUSY"}}
+[info] >  {"verifications":{"app":"MISSING","auth":"VALID"},"logging.googleapis.com/labels":{"firebase-log-type":"callable-request-verification"},"severity":"DEBUG","message":"Callable request verification passed"} {"user":{"verifications":{"app":"MISSING","auth":"VALID"},"logging.googleapis.com/labels":{"firebase-log-type":"callable-request-verification"},"severity":"DEBUG","message":"Callable request verification passed"},"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"\u001b[90m> \u001b[39m {\"verifications\":{\"app\":\"MISSING\",\"auth\":\"VALID\"},\"logging.googleapis.com/labels\":{\"firebase-log-type\":\"callable-request-verification\"},\"severity\":\"DEBUG\",\"message\":\"Callable request verification passed\"}"}}
+[debug] [2026-12-15T01:13:31.812Z] Finishing up request with event=pause {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finishing up request with event=pause"}}
+[info] i  functions: Finished "us-central1-portal" in 149.2851ms {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finished \"us-central1-portal\" in 149.2851ms"}}
+[debug] [2026-12-15T01:13:31.813Z] [worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: IDLE {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"[worker-us-central1-portal-9a3aaa3b-133c-4ac0-b67e-44d19511fdc9]: IDLE"}}
+[debug] [2026-12-15T01:13:31.813Z] Finishing up request with event=finish {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finishing up request with event=finish"}}
+[debug] [2026-12-15T01:13:31.813Z] Finishing up request with event=close {"metadata":{"emulator":{"name":"functions"},"function":{"name":"us-central1-portal"},"extension":{},"message":"Finishing up request with event=close"}}
+[debug] [2026-12-15T01:13:31.813Z] [work-queue] {"queuedWork":[],"queueLength":0,"runningWork":[],"workRunningCount":0}
+[debug] [2026-12-15T01:13:44.262Z] Dec 15, 2026 9:13:44 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:13:44 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:13:50.973Z] Dec 15, 2026 9:13:50 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:13:50 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:13:50.990Z] Dec 15, 2026 9:13:50 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:13:50 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:13:51.002Z] Dec 15, 2026 9:13:51 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:13:51 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:14:51.041Z] Dec 15, 2026 9:14:51 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:14:51 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:15:51.081Z] Dec 15, 2026 9:15:51 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:15:51 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:16:27.394Z] Dec 15, 2026 9:16:27 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+Dec 15, 2026 9:16:27 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:16:27 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\nDec 15, 2026 9:16:27 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:16:27.394Z] Dec 15, 2026 9:16:27 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:16:27 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:16:27.395Z] Dec 15, 2026 9:16:27 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:16:27 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T01:16:27.403Z] Dec 15, 2026 9:16:27 AM com.google.cloud.datastore.emulator.firestore.webchannel.FirestoreV1WebChannelAdapter$FirestoreListenHandler onClose
+INFO: channel closed
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:16:27 AM com.google.cloud.datastore.emulator.firestore.webchannel.FirestoreV1WebChannelAdapter$FirestoreListenHandler onClose\r\nINFO: channel closed\r\n"}}
+[debug] [2026-12-15T01:16:27.440Z] Dec 15, 2026 9:16:27 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 9:16:27 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T05:18:48.097Z] Dec 15, 2026 1:18:46 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+Dec 15, 2026 1:18:46 PM com.google.cloud.datastore.emulator.firestore.webchannel.FirestoreV1WebChannelAdapter$FirestoreListenHandler onClose
+INFO: channel closed
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 1:18:46 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\nDec 15, 2026 1:18:46 PM com.google.cloud.datastore.emulator.firestore.webchannel.FirestoreV1WebChannelAdapter$FirestoreListenHandler onClose\r\nINFO: channel closed\r\n"}}
+[debug] [2026-12-15T05:18:58.290Z] Dec 15, 2026 1:18:58 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 1:18:58 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T05:18:58.315Z] Dec 15, 2026 1:18:58 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 1:18:58 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T05:18:58.325Z] Dec 15, 2026 1:18:58 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 1:18:58 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T05:18:58.357Z] Dec 15, 2026 1:18:58 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 1:18:58 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T05:19:59.478Z] Dec 15, 2026 1:19:59 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 1:19:59 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T05:20:59.508Z] Dec 15, 2026 1:20:59 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 1:20:59 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T05:21:59.539Z] Dec 15, 2026 1:21:59 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 1:21:59 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T05:22:59.561Z] Dec 15, 2026 1:22:59 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 1:22:59 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T05:23:59.585Z] Dec 15, 2026 1:23:59 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 1:23:59 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T05:25:51.870Z] Dec 15, 2026 1:25:51 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+Dec 15, 2026 1:25:51 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 1:25:51 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\nDec 15, 2026 1:25:51 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T05:25:51.871Z] Dec 15, 2026 1:25:51 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 1:25:51 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T05:25:51.891Z] Dec 15, 2026 1:25:51 PM com.google.cloud.datastore.emulator.firestore.webchannel.FirestoreV1WebChannelAdapter$FirestoreListenHandler onClose
+INFO: channel closed
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 1:25:51 PM com.google.cloud.datastore.emulator.firestore.webchannel.FirestoreV1WebChannelAdapter$FirestoreListenHandler onClose\r\nINFO: channel closed\r\n"}}
+[debug] [2026-12-15T05:25:51.973Z] Dec 15, 2026 1:25:51 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 1:25:51 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T05:25:56.084Z] Dec 15, 2026 1:25:56 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+Dec 15, 2026 1:25:56 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 1:25:56 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\nDec 15, 2026 1:25:56 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T05:25:56.094Z] Dec 15, 2026 1:25:56 PM com.google.cloud.datastore.emulator.firestore.webchannel.FirestoreV1WebChannelAdapter$FirestoreListenHandler onClose
+INFO: channel closed
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 1:25:56 PM com.google.cloud.datastore.emulator.firestore.webchannel.FirestoreV1WebChannelAdapter$FirestoreListenHandler onClose\r\nINFO: channel closed\r\n"}}
+[debug] [2026-12-15T05:25:56.293Z] Dec 15, 2026 1:25:56 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 1:25:56 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T05:26:56.324Z] Dec 15, 2026 1:26:56 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 1:26:56 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T05:27:56.339Z] Dec 15, 2026 1:27:56 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 1:27:56 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T05:28:56.375Z] Dec 15, 2026 1:28:56 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 1:28:56 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T05:29:56.399Z] Dec 15, 2026 1:29:56 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 1:29:56 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T05:30:56.419Z] Dec 15, 2026 1:30:56 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 1:30:56 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T05:31:56.445Z] Dec 15, 2026 1:31:56 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 1:31:56 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T05:32:56.466Z] Dec 15, 2026 1:32:56 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 1:32:56 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T05:34:40.079Z] Dec 15, 2026 1:34:40 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+Dec 15, 2026 1:34:40 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 1:34:40 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\nDec 15, 2026 1:34:40 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T05:34:40.088Z] Dec 15, 2026 1:34:40 PM com.google.cloud.datastore.emulator.firestore.webchannel.FirestoreV1WebChannelAdapter$FirestoreListenHandler onClose
+INFO: channel closed
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 1:34:40 PM com.google.cloud.datastore.emulator.firestore.webchannel.FirestoreV1WebChannelAdapter$FirestoreListenHandler onClose\r\nINFO: channel closed\r\n"}}
+[debug] [2026-12-15T05:34:40.113Z] Dec 15, 2026 1:34:40 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 1:34:40 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T05:34:43.052Z] Dec 15, 2026 1:34:43 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 1:34:43 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T05:34:43.059Z] Dec 15, 2026 1:34:43 PM com.google.cloud.datastore.emulator.firestore.webchannel.FirestoreV1WebChannelAdapter$FirestoreListenHandler onClose
+INFO: channel closed
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 1:34:43 PM com.google.cloud.datastore.emulator.firestore.webchannel.FirestoreV1WebChannelAdapter$FirestoreListenHandler onClose\r\nINFO: channel closed\r\n"}}
+[debug] [2026-12-15T05:34:43.068Z] Dec 15, 2026 1:34:43 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 1:34:43 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T05:34:43.095Z] Dec 15, 2026 1:34:43 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 1:34:43 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-15T05:35:16.624Z] Dec 15, 2026 1:35:16 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 15, 2026 1:35:16 PM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-16T17:04:43.953Z] Dec 17, 2026 1:04:43 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 17, 2026 1:04:43 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-16T17:04:43.960Z] Dec 17, 2026 1:04:43 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 17, 2026 1:04:43 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-16T17:04:43.968Z] Dec 17, 2026 1:04:43 AM com.google.cloud.datastore.emulator.firestore.webchannel.FirestoreV1WebChannelAdapter$FirestoreListenHandler onClose
+INFO: channel closed
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 17, 2026 1:04:43 AM com.google.cloud.datastore.emulator.firestore.webchannel.FirestoreV1WebChannelAdapter$FirestoreListenHandler onClose\r\nINFO: channel closed\r\n"}}
+[debug] [2026-12-16T17:04:44.082Z] Dec 17, 2026 1:04:44 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 17, 2026 1:04:44 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-16T17:06:44.836Z] Dec 17, 2026 1:06:44 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 17, 2026 1:06:44 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-16T17:06:48.345Z] Dec 17, 2026 1:06:48 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 17, 2026 1:06:48 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-16T17:06:48.346Z] Dec 17, 2026 1:06:48 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 17, 2026 1:06:48 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-16T17:06:48.399Z] Dec 17, 2026 1:06:48 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 17, 2026 1:06:48 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-16T17:06:48.433Z] Dec 17, 2026 1:06:48 AM com.google.cloud.datastore.emulator.firestore.webchannel.FirestoreV1WebChannelAdapter$FirestoreListenHandler onClose
+INFO: channel closed
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 17, 2026 1:06:48 AM com.google.cloud.datastore.emulator.firestore.webchannel.FirestoreV1WebChannelAdapter$FirestoreListenHandler onClose\r\nINFO: channel closed\r\n"}}
+[debug] [2026-12-16T17:06:51.819Z] Dec 17, 2026 1:06:51 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 17, 2026 1:06:51 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-16T17:07:51.848Z] Dec 17, 2026 1:07:51 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 17, 2026 1:07:51 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-16T17:08:51.905Z] Dec 17, 2026 1:08:51 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 17, 2026 1:08:51 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-16T17:09:51.933Z] Dec 17, 2026 1:09:51 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 17, 2026 1:09:51 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-16T17:10:51.956Z] Dec 17, 2026 1:10:51 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 17, 2026 1:10:51 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-16T17:11:51.994Z] Dec 17, 2026 1:11:51 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 17, 2026 1:11:51 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-16T17:12:52.018Z] Dec 17, 2026 1:12:52 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 17, 2026 1:12:52 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-16T17:13:52.056Z] Dec 17, 2026 1:13:52 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 17, 2026 1:13:52 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-16T17:14:52.093Z] Dec 17, 2026 1:14:52 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 17, 2026 1:14:52 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-16T17:15:52.118Z] Dec 17, 2026 1:15:52 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 17, 2026 1:15:52 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-16T17:16:52.159Z] Dec 17, 2026 1:16:52 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 17, 2026 1:16:52 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-16T17:17:52.196Z] Dec 17, 2026 1:17:52 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 17, 2026 1:17:52 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-16T17:18:52.224Z] Dec 17, 2026 1:18:52 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 17, 2026 1:18:52 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-16T17:19:52.241Z] Dec 17, 2026 1:19:52 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 17, 2026 1:19:52 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-16T17:20:52.292Z] Dec 17, 2026 1:20:52 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 17, 2026 1:20:52 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-16T17:21:52.370Z] Dec 17, 2026 1:21:52 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 17, 2026 1:21:52 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-16T17:22:52.401Z] Dec 17, 2026 1:22:52 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 17, 2026 1:22:52 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-16T17:23:09.888Z] Dec 17, 2026 1:23:09 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 17, 2026 1:23:09 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-17T16:37:35.801Z] Dec 18, 2026 12:37:35 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 12:37:35 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-17T16:37:35.809Z] Dec 18, 2026 12:37:35 AM com.google.cloud.datastore.emulator.firestore.webchannel.FirestoreV1WebChannelAdapter$FirestoreListenHandler onClose
+INFO: channel closed
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 12:37:35 AM com.google.cloud.datastore.emulator.firestore.webchannel.FirestoreV1WebChannelAdapter$FirestoreListenHandler onClose\r\nINFO: channel closed\r\n"}}
+[debug] [2026-12-17T16:37:35.872Z] Dec 18, 2026 12:37:35 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 12:37:35 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-17T16:37:35.956Z] Dec 18, 2026 12:37:35 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 12:37:35 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-17T16:38:35.977Z] Dec 18, 2026 12:38:35 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 12:38:35 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-17T16:39:36.008Z] Dec 18, 2026 12:39:36 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 12:39:36 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-17T16:40:21.023Z] Dec 18, 2026 12:40:21 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 12:40:21 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-17T16:41:21.038Z] Dec 18, 2026 12:41:21 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 12:41:21 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-17T16:42:21.064Z] Dec 18, 2026 12:42:21 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 12:42:21 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-17T16:43:21.088Z] Dec 18, 2026 12:43:21 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 12:43:21 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-17T16:44:21.115Z] Dec 18, 2026 12:44:21 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 12:44:21 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-17T16:45:21.145Z] Dec 18, 2026 12:45:21 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 12:45:21 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-17T16:46:21.174Z] Dec 18, 2026 12:46:21 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 12:46:21 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-17T16:47:21.193Z] Dec 18, 2026 12:47:21 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 12:47:21 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-17T16:48:21.230Z] Dec 18, 2026 12:48:21 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 12:48:21 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-17T16:49:21.269Z] Dec 18, 2026 12:49:21 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 12:49:21 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-17T16:50:21.307Z] Dec 18, 2026 12:50:21 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 12:50:21 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-17T16:51:21.339Z] Dec 18, 2026 12:51:21 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 12:51:21 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-17T16:51:59.600Z] Dec 18, 2026 12:51:59 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 12:51:59 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-17T16:51:59.602Z] Dec 18, 2026 12:51:59 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 12:51:59 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-17T16:51:59.603Z] Dec 18, 2026 12:51:59 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 12:51:59 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-17T16:51:59.607Z] Dec 18, 2026 12:51:59 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 12:51:59 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-17T16:51:59.630Z] Dec 18, 2026 12:51:59 AM com.google.cloud.datastore.emulator.firestore.webchannel.FirestoreV1WebChannelAdapter$FirestoreListenHandler onClose
+INFO: channel closed
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 12:51:59 AM com.google.cloud.datastore.emulator.firestore.webchannel.FirestoreV1WebChannelAdapter$FirestoreListenHandler onClose\r\nINFO: channel closed\r\n"}}
+[debug] [2026-12-17T16:51:59.727Z] Dec 18, 2026 12:51:59 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 12:51:59 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-17T16:52:37.558Z] Dec 18, 2026 12:52:37 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 12:52:37 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-17T16:52:37.683Z] Dec 18, 2026 12:52:37 AM com.google.cloud.datastore.emulator.firestore.webchannel.FirestoreV1WebChannelAdapter$FirestoreListenHandler onClose
+INFO: channel closed
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 12:52:37 AM com.google.cloud.datastore.emulator.firestore.webchannel.FirestoreV1WebChannelAdapter$FirestoreListenHandler onClose\r\nINFO: channel closed\r\n"}}
+[debug] [2026-12-17T16:52:43.865Z] Dec 18, 2026 12:52:43 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 12:52:43 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-17T16:52:53.815Z] Dec 18, 2026 12:52:53 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 12:52:53 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-17T16:53:11.980Z] Dec 18, 2026 12:53:11 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 12:53:11 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-17T16:54:12.466Z] Dec 18, 2026 12:54:12 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 12:54:12 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-17T16:55:12.535Z] Dec 18, 2026 12:55:12 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 12:55:12 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-17T16:56:12.597Z] Dec 18, 2026 12:56:12 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 12:56:12 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-17T16:57:12.655Z] Dec 18, 2026 12:57:12 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 12:57:12 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-17T16:58:12.744Z] Dec 18, 2026 12:58:12 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 12:58:12 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-17T16:59:12.800Z] Dec 18, 2026 12:59:12 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 12:59:12 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-17T17:00:12.848Z] Dec 18, 2026 1:00:12 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 1:00:12 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-17T17:01:12.897Z] Dec 18, 2026 1:01:12 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 1:01:12 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
+[debug] [2026-12-17T17:02:12.946Z] Dec 18, 2026 1:02:12 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead
+INFO: Detected non-HTTP/2 connection.
+ {"metadata":{"emulator":{"name":"firestore"},"message":"Dec 18, 2026 1:02:12 AM io.gapi.emulators.netty.HttpVersionRoutingHandler channelRead\r\nINFO: Detected non-HTTP/2 connection.\r\n"}}
