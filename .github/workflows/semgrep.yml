@@ -24,7 +24,7 @@ jobs:
 
       - name: Run Semgrep Security Scan
         run: |
-          semgrep scan --config auto --metrics=off --json-output=semgrep-report.json .
+          semgrep scan --config auto --json-output=semgrep-report.json .
 
       - name: Upload Security Report
         if: always()
